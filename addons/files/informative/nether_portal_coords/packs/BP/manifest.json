@@ -1,0 +1,59 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "Nether Portal Coords BP - Informative - Bedrock Tweaks",
+		"description": "Calculate coordinates for matching portals. /bt:portalcoords",
+		"uuid": "e2911610-f4d0-430e-ba32-4e0b61d137a8",
+		"pack_scope": "world",
+		"version": [
+			1,
+			0,
+			0
+		],
+		"min_engine_version": [
+			1,
+			21,
+			50
+		]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "6fadcb2d-500f-4023-9a56-c0f0aca9b862",
+			"version": [
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "6252ab70-d34c-448b-bb5d-24c24e6b315d",
+			"entry": "scripts/main.js",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "242b3e25-be3f-453f-b89c-4a189a8df0b8",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"metadata": {
+		"product_type": "addon",
+		"authors": [
+			"Vanilla Tweaks",
+			"Bedrock Tweaks",
+			"DrPapaya17"
+		]
+	}
+}

@@ -17,6 +17,18 @@
 					"version": "1.21 - 1.0.0"
 				}
 			]
+		},
+		{
+			"id": "informative",
+			"name": "Informative",
+			"packs": [
+				{
+					"id": "nether_portal_coords",
+					"name": "Nether Portal Coords",
+					"description": "Calculate coordinates for matching portals. Use the chat command /bt:portalcoords",
+					"version": "1.21 - 1.0.0"
+				}
+			]
 		}
 	],
 	"combinations": [],

@@ -1,0 +1,6 @@
+pack.name=Nether Portal Coords - Informative - Bedrock Tweaks
+pack.description=Calculate coordinates for matching portals. Use the chat command /bt:portalcoords
+
+bt.portal_coords.overworld=§eOverworld: §6%1, %2, %3 §7-> §eSuggested Nether: §6%4, %5, %6
+bt.portal_coords.nether=§eNether: §6%1, %2, %3 §7-> §eSuggested Overworld: §6%4, %5, %6
+bt.portal_coords.error=§cMust be in Overworld or Nether to use /bt:portalcoords

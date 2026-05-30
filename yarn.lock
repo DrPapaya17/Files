@@ -27,6 +27,28 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@bedrock-tweaks/nether-portal-coords@workspace:addons/files/informative/nether_portal_coords":
+  version: 0.0.0-use.local
+  resolution: "@bedrock-tweaks/nether-portal-coords@workspace:addons/files/informative/nether_portal_coords"
+  dependencies:
+    "@eslint/js": "npm:^9.38.0"
+    "@eslint/json": "npm:^0.13.2"
+    "@minecraft/common": "npm:1.2.0"
+    "@minecraft/math": "npm:2.2.11"
+    "@minecraft/server": "npm:2.2.0"
+    "@minecraft/server-ui": "npm:^2.0.0"
+    "@minecraft/vanilla-data": "npm:1.21.114"
+    "@stylistic/eslint-config": "npm:^1.1.0"
+    "@stylistic/eslint-plugin": "npm:^5.4.0"
+    "@typescript-eslint/eslint-plugin": "npm:^8.46.1"
+    "@typescript-eslint/parser": "npm:^8.46.1"
+    eslint: "npm:^9.38.0"
+    eslint-plugin-minecraft-linting: "npm:^2.0.10"
+    typescript: "npm:^5.9.3"
+    typescript-eslint: "npm:^8.46.1"
+  languageName: unknown
+  linkType: soft
+
 "@eslint-community/eslint-utils@npm:^4.4.0, @eslint-community/eslint-utils@npm:^4.7.0, @eslint-community/eslint-utils@npm:^4.8.0, @eslint-community/eslint-utils@npm:^4.9.0":
   version: 4.9.0
   resolution: "@eslint-community/eslint-utils@npm:4.9.0"
@@ -1040,6 +1062,12 @@ __metadata:
   checksum: 10c0/8b51313850dd33605c6c9d3fd9638b714f4c4c40250cff658209f30d40da60f78992fb2df5dabee4acf589a6a82bbc79ad5486550754bd9ec4e3fc0d4a57d6a6
   languageName: node
   linkType: hard
+
+"informative-afe907@workspace:addons/files/informative":
+  version: 0.0.0-use.local
+  resolution: "informative-afe907@workspace:addons/files/informative"
+  languageName: unknown
+  linkType: soft
 
 "is-extglob@npm:^2.1.1":
   version: 2.1.1
